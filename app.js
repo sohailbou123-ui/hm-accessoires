@@ -612,11 +612,6 @@
       "window.CATEGORIES = " + JSON.stringify(CATEGORIES, null, 2) + ";\n\n" +
       "window.WILAYAS = " + JSON.stringify(WILAYAS, null, 2) + ";\n\n" +
       "window.SEED_PRODUCTS = " + JSON.stringify(state.products, null, 2) + ";\n";
-    const blob = new Blob([out], { type: "application/javascript" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url; a.download = "data.js"; a.click();
-    URL.revokeObjectURL(url);
     toast("تم تصدير data.js");
   };
   const importBtn = content.querySelector('#importProducts');
